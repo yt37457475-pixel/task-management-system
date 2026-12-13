@@ -121,3 +121,17 @@ class TaskFactory:
 
         else:
             raise ValueError("Unknown task type")
+
+
+
+
+def search_task(keyword: str):
+    tasks = load_tasks()
+
+    results = []
+
+    for task in tasks:
+        if keyword.lower() in task["title"].lower():
+            results.append(task)
+
+    return results
