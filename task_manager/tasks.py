@@ -135,3 +135,17 @@ def search_task(keyword: str):
             results.append(task)
 
     return results
+
+
+
+
+def filter_tasks(completed: bool):
+    tasks = load_tasks()
+
+    results = []
+
+    for task in tasks:
+        if task["completed"] == completed:
+            results.append(task)
+
+    return results
