@@ -98,6 +98,3 @@ print(task3.priority)
 
 
 
-from task_manager.tasks import filter_tasks
-completed_tasks = filter_tasks(True)
-print(completed_tasks)
