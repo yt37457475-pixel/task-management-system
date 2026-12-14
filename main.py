@@ -90,9 +90,14 @@ print(task.priority)
 task1 = TaskFactory.create_task("normal", "Learn Python")
 task2 = TaskFactory.create_task("urgent", "Finish Project")
 task3 = TaskFactory.create_task("scheduled", "Meeting")
-task4 = TaskFactory.create_task("vip", "Special Task")
+
 
 print(task1.priority)
 print(task2.priority)
 print(task3.priority)
-print(task4.priority)
+
+
+
+from task_manager.tasks import filter_tasks
+completed_tasks = filter_tasks(True)
+print(completed_tasks)
