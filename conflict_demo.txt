@@ -1,2 +1,0 @@
-Hello from main version 2
-Hello from feature
