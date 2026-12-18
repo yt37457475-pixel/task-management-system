@@ -17,6 +17,8 @@ A Python-based task management application built using Object-Oriented Programmi
 ```text
 task-management-system/
 │
+├── main.py
+│
 ├── models/
 │   ├── task.py
 │   └── task_types.py
@@ -30,13 +32,11 @@ task-management-system/
 ├── tests/
 │   ├── test_task.py
 │   ├── test_service.py
-│   ├── test_storage.py
-│   └── test_tasks.py
+│   └── test_storage.py
 │
 ├── data/
-│   └── tasks.json
+│   └── tasks.json  # Created locally when needed
 │
-├── main.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
